@@ -1,1 +1,1 @@
-## Welcome to the Coalescence® Framework Wiki!
+## Welcome to the Coalescence® Framework Wiki
